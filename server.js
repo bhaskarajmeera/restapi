@@ -5,7 +5,18 @@ const port = 8000
 
 /* router end point */
 app.get('/', (req, res) => {
-  res.send('Hello World!')
+  res.send('get method')
+})
+app.post('/', (req, res) => {
+  res.send('post method')
+})
+
+app.put('/', (req, res) => {
+  res.send('post method')
+})
+
+app.delete('/', (req, res) => {
+  res.send('post method')
 })
 /* port entr */
 app.listen(port, () => {
