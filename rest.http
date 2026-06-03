@@ -1,0 +1,14 @@
+### get request
+
+GET http://localhost:8000
+
+### post request
+
+POST  http://localhost:8000
+Content-Type: application/json
+
+{"id":"6","fName":"dhiva","lName":"ajmeera"}
+
+
+### delete request
+DELETE http://localhost:8000/2
